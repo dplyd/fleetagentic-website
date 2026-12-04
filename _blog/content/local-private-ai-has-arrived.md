@@ -1,7 +1,6 @@
 ---
 title: "Local Private AI Has Arrived"
 date: 2026-09-03
-author: "Kendall Miller"
 eyebrow: "Perspective"
 summary: "Open-weight models have crossed the capability threshold the closed labs crossed last December — and the hardware to run them well has collapsed from a server rack to a box on your desk. For healthcare, defense, legal, and finance, that removes the last reason to keep AI on the sidelines."
 draft: false

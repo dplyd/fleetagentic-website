@@ -1,7 +1,6 @@
 ---
 title: "CMMC Phase 2 is Paused For Now. Here's What What Means for CUI and AI Tools"
 date: 2026-10-13T08:00:00-04:00
-author: "Kendall Miller"
 eyebrow: "Defense"
 slug: "cmmc-phase-2-paused-ai-tools"
 summary: "DoD suspended CMMC Phase 2 in July 2026. Your DFARS 7012 and NIST 800-171 obligations did not pause. What changed, what didn't, and how AI fits."

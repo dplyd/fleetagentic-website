@@ -422,19 +422,11 @@ Leadership team
 
 Founders and operators who have built, scaled and sold companies before. Together we bring decades of startup leadership, enterprise engineering, regulated-industry delivery and product design to Fleet Agentic.
 
-Fleet Agentic was formerly known as DPLYD. It was founded by Greg Ebert, Dana Hawthorne and Kendall Miller to close the gap between frontier AI productivity and the data-handling obligations of regulated organizations.
+Fleet Agentic was formerly known as DPLYD. It was founded by Greg Ebert and Dana Hawthorne to close the gap between frontier AI productivity and the data-handling obligations of regulated organizations.
 
 The founding observation: every “compliant” cloud AI product still asks you to ship your most sensitive content, or an index derived from it, to somebody else’s computer. Fleet Agentic’s answer is to move the computer instead.
 
 The name describes the product: a fleet of AI agents, working as a team, in formation, on hardware you control. We install and operate the hardware; you own the boundary. Every demo is given by one of the founders, on your own data.
-
-### Kendall Miller
-
-Founder & CEO
-
-16 years in startup leadership. Two successful exits from CEO and board seats. Founder of CTO Lunches, Grow Big Advisors and Friday Deployment Spirits, and a long-time startup advisor and operator.
-
-LinkedIn →
 
 ### Greg Ebert
 

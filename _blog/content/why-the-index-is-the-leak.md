@@ -1,7 +1,6 @@
 ---
 title: "Why the Index Is the Leak: How AI Search Copies Sensitive Data Off-Site"
 date: 2026-09-28
-author: "Kendall Miller"
 eyebrow: "Explainer"
 slug: "why-the-index-is-the-leak"
 summary: "Your files stayed put, but the AI index built from them did not. What it contains, what research shows it can reveal, and five vendor questions."
