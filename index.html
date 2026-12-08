@@ -368,20 +368,6 @@ p { margin: 0; }
 @media (max-width: 860px) { .leak { grid-template-columns: 1fr; gap: 32px; } }
 @media (max-width: 480px) { .leak dl div { grid-template-columns: 1fr; gap: 4px; } }
 
-/* Pricing */
-.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.plan { border-radius: 10px; padding: 32px; display: grid; gap: 14px; align-content: start; background: var(--navy-card); border: 1px solid var(--navy-line); }
-.plan.leased { border: 2px solid var(--brass); background: linear-gradient(160deg, #163A66, var(--navy-deep)); }
-.plan .price { font-family: var(--display); font-weight: 700; font-size: clamp(2.6rem, 5vw, 3.6rem); line-height: 1; font-variant-numeric: tabular-nums; }
-.plan .price small { font-size: 1.1rem; font-weight: 600; color: var(--mist); margin-left: 4px; }
-.plan p { color: var(--mist); }
-.plan ul { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
-.plan li { padding-left: 22px; position: relative; color: #C9D6E3; font-size: 0.97rem; }
-.plan li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 10px; height: 2px; background: var(--brass); }
-.pricenote { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 10px 32px; color: var(--mist); font-size: 0.97rem; }
-.pricenote strong { color: var(--sail); font-weight: 600; }
-@media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
-
 /* Industries */
 .verticals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .verticals article { border-top: 3px solid var(--chart); background: var(--navy-card); border-radius: 0 0 8px 8px; padding: 24px; display: grid; gap: 10px; align-content: start; }
@@ -521,7 +507,6 @@ a.case:hover h3 { color: var(--brass); }
       <li><a href="#model">How it works</a></li>
       <li><a href="#agents">Agents</a></li>
       <li><a href="#security">Security</a></li>
-      <li><a href="#pricing">Pricing</a></li>
       <li><a href="#verticals">Industries</a></li>
       <li><a href="#leadership">Leadership</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -533,7 +518,7 @@ a.case:hover h3 { color: var(--brass); }
     </div>
   </div>
   <nav class="mobnav" id="mobnav" hidden>
-    <a href="#model">How it works</a><a href="#agents">Agents</a><a href="#security">Security</a><a href="#pricing">Pricing</a><a href="#verticals">Industries</a><a href="#leadership">Leadership</a><a href="#faq">FAQ</a><a href="/blog/">Blog</a>
+    <a href="#model">How it works</a><a href="#agents">Agents</a><a href="#security">Security</a><a href="#verticals">Industries</a><a href="#leadership">Leadership</a><a href="#faq">FAQ</a><a href="/blog/">Blog</a>
   </nav>
 </header>
 
@@ -740,34 +725,6 @@ a.case:hover h3 { color: var(--brass); }
     </div>
   </section>
 
-  <section class="band" id="pricing">
-    <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Pricing</p>
-        <h2>Two ways to run it. Never per token.</h2>
-        <p class="lede">No per-token metering and no surprise overages. Seats and price are known up front.</p>
-      </div>
-      <div class="plans">
-        <article class="plan">
-          <p class="eyebrow">Your hardware</p>
-          <p class="price">$500<small>/month</small></p>
-          <p data-cfg="prices.entry.body">Includes 1 seat, then $25 per additional seat per month. Software, models, and management on hardware you buy and own.</p>
-          <ul><li>Fits inside your own accreditation boundary</li><li>We patch, monitor and maintain the software stack</li></ul>
-        </article>
-        <article class="plan leased">
-          <p class="eyebrow">Fully leased</p>
-          <p class="price">$5,000<small>/month</small></p>
-          <p data-cfg="prices.full.body">As many seats as the hardware supports. Hardware, models, maintenance, patching, and support. No CapEx.</p>
-          <ul><li>One flat fee for the whole team</li><li>We own the hardware, updates and lifecycle</li></ul>
-        </article>
-      </div>
-      <div class="pricenote">
-        <span><strong>Example:</strong> a 10-person team on your own hardware is $725/month.</span>
-        <span><strong>Leased:</strong> $5,000/month all-in, however many people use it.</span>
-      </div>
-    </div>
-  </section>
-
   <section class="band deep" id="verticals">
     <div class="wrap">
       <div class="head">
@@ -959,7 +916,7 @@ a.case:hover h3 { color: var(--brass); }
         <p class="motto">Explore further. Arrive safely.</p>
       </div>
       <div class="foot-cols">
-        <div><h4>Product</h4><a href="#model">How it works</a><a href="#security">Security</a><a href="#pricing">Pricing</a><a href="#verticals">Industries</a><a href="solutions/legal/">Legal AI</a><a href="solutions/healthcare/">Healthcare AI</a><a href="solutions/defense/">Defense AI</a></div>
+        <div><h4>Product</h4><a href="#model">How it works</a><a href="#security">Security</a><a href="#verticals">Industries</a><a href="solutions/legal/">Legal AI</a><a href="solutions/healthcare/">Healthcare AI</a><a href="solutions/defense/">Defense AI</a></div>
         <div><h4>Learn</h4><a href="learn/the-index-is-the-leak/">The Index Is the Leak</a><a href="case-studies/">Case Studies</a><a href="/blog/">Blog</a><a href="#faq">FAQ</a></div>
         <div><h4>Company</h4><a href="#leadership">Leadership</a><a href="carrier/">Carrier Partner Program</a><a href="#book">Book a Demo</a><a href="#contact">Contact Sales</a><a href="mailto:info@fleetagentic.ai">info@fleetagentic.ai</a></div>
       </div>
