@@ -393,9 +393,8 @@ p { margin: 0; }
 .contact code { font-family: var(--mono); color: var(--sail); user-select: all; }
 
 /* Book + contact */
-.reach { margin-top: 48px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: stretch; }
+.reach { margin: 48px auto 0; max-width: 640px; display: grid; }
 .panel { background: var(--navy-card); border: 1px solid var(--navy-line); border-radius: 10px; padding: clamp(22px, 3vw, 34px); display: grid; gap: 16px; align-content: start; min-width: 0; }
-.panel.book { border: 2px solid var(--brass); }
 .panel h3 { font-size: 1.8rem; font-weight: 700; }
 .muted { color: var(--mist); }
 .small { font-size: 0.92rem; }
@@ -423,7 +422,6 @@ p { margin: 0; }
 .copy { font: inherit; font-size: 0.82rem; color: var(--brass); background: none; border: 1px solid rgba(201,162,75,0.5); border-radius: 4px; padding: 2px 8px; margin-left: 6px; cursor: pointer; }
 button.btn { cursor: pointer; font-family: var(--display); }
 button.btn[disabled] { opacity: 0.6; cursor: progress; }
-@media (max-width: 860px) { .reach { grid-template-columns: 1fr; } }
 @media (max-width: 420px) { .days { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; } .day b { font-size: 1.2rem; } }
 
 
@@ -460,7 +458,6 @@ section[id], [id="posture"], [id="contact"], [id="case-studies"] { scroll-margin
 .more:hover { text-decoration: underline; text-underline-offset: 3px; }
 a.case { text-decoration: none; color: inherit; }
 a.case:hover h3 { color: var(--brass); }
-.calembed { height: 560px; overflow: auto; border: 1px solid var(--navy-line); border-radius: 8px; background: var(--navy-deep); }
 .gotcha { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .panel a { color: var(--sail); }
 .site-foot { border-top: 1px solid rgba(141,169,196,0.16); background: var(--navy-deep); }
@@ -877,14 +874,6 @@ a.case:hover h3 { color: var(--brass); }
       <p class="domain" style="margin-top:28px">FLEETAGENTIC.AI</p>
 
       <div class="reach">
-        <div class="panel book">
-          <p class="eyebrow">Schedule a demo</p>
-          <h3>See it on your own data.</h3>
-          <p class="muted">A 30-minute walkthrough with the founder: Fleet Agentic, Lighthouse and Sentinel, on your own data.</p>
-          <div id="cal-inline" class="calembed"></div>
-          <a class="btn" id="calendarBtn" href="https://cal.com/kdplyd/30min" target="_blank" rel="noopener">Open scheduling calendar →</a>
-        </div>
-
         <form class="panel form" id="contact" novalidate>
           <p class="eyebrow">Contact sales</p>
           <h3>Tell us what you need.</h3>
@@ -933,13 +922,6 @@ a.case:hover h3 { color: var(--brass); }
   if (t && m) {
     t.addEventListener('click', function () { var open = !m.hidden; m.hidden = open; t.setAttribute('aria-expanded', String(!open)); });
     m.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { m.hidden = true; t.setAttribute('aria-expanded', 'false'); }); });
-  }
-  // cal.com inline embed
-  (function (C, A, L) { var p = function (a, ar) { a.q.push(ar); }; var d = C.document; C.Cal = C.Cal || function () { var cal = C.Cal; var ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { var api = function () { p(api, arguments); }; var namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-  if (q('#cal-inline')) {
-    Cal("init", "30min", { origin: "https://cal.com" });
-    Cal.ns["30min"]("inline", { elementOrSelector: "#cal-inline", config: { layout: "month_view" }, calLink: "kdplyd/30min" });
-    Cal.ns["30min"]("ui", { hideEventTypeDetails: false, layout: "month_view", theme: "dark", cssVarsPerTheme: { dark: { "cal-brand": "#C9A24B" } } });
   }
   // contact form -> Formspree
   var FORM_ENDPOINT = 'https://formspree.io/f/myegqzyn';
