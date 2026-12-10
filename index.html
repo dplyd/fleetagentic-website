@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TP6S8VX3');</script>
+<!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#081E3A">
@@ -480,6 +487,10 @@ a.case:hover h3 { color: var(--brass); }
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TP6S8VX3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <g id="mark">
@@ -944,7 +955,11 @@ a.case:hover h3 { color: var(--brass); }
       body: JSON.stringify({ name: name, email: email, company: company, message: need, _gotcha: gotcha ? gotcha.value : '', _subject: 'Fleet Agentic enquiry — ' + (company || name) })
     }).then(function (r) {
       if (!r.ok) throw new Error('send failed');
-      window.location.href = '/thanks/';
+      var go = function () { window.location.href = '/thanks/'; };
+      var done = false, once = function () { if (!done) { done = true; go(); } };
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'generate_lead', form_name: 'contact_sales', eventCallback: once, eventTimeout: 1500 });
+      setTimeout(once, 1800);
     }).catch(function () {
       btn.disabled = false; btn.textContent = 'Send message →';
       show('Your message didn’t send. Please email greg@fleetagentic.ai.', 'err');
